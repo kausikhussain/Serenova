@@ -1,0 +1,567 @@
+{
+  "totalExpected": 56,
+  "completed": 0,
+  "missing": 56,
+  "entries": [
+    {
+      "id": "B-living-15-30",
+      "tower": "B",
+      "roomId": "living",
+      "timePreset": "15-30",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\B-living-15-30.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "B-living-17-40",
+      "tower": "B",
+      "roomId": "living",
+      "timePreset": "17-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\B-living-17-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "B-living-19-45",
+      "tower": "B",
+      "roomId": "living",
+      "timePreset": "19-45",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\B-living-19-45.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "B-living-21-40",
+      "tower": "B",
+      "roomId": "living",
+      "timePreset": "21-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\B-living-21-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "B-master-15-30",
+      "tower": "B",
+      "roomId": "master",
+      "timePreset": "15-30",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\B-master-15-30.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "B-master-17-40",
+      "tower": "B",
+      "roomId": "master",
+      "timePreset": "17-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\B-master-17-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "B-master-19-45",
+      "tower": "B",
+      "roomId": "master",
+      "timePreset": "19-45",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\B-master-19-45.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "B-master-21-40",
+      "tower": "B",
+      "roomId": "master",
+      "timePreset": "21-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\B-master-21-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "B-kitchen-15-30",
+      "tower": "B",
+      "roomId": "kitchen",
+      "timePreset": "15-30",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\B-kitchen-15-30.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "B-kitchen-17-40",
+      "tower": "B",
+      "roomId": "kitchen",
+      "timePreset": "17-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\B-kitchen-17-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "B-kitchen-19-45",
+      "tower": "B",
+      "roomId": "kitchen",
+      "timePreset": "19-45",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\B-kitchen-19-45.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "B-kitchen-21-40",
+      "tower": "B",
+      "roomId": "kitchen",
+      "timePreset": "21-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\B-kitchen-21-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "B-guest-15-30",
+      "tower": "B",
+      "roomId": "guest",
+      "timePreset": "15-30",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\B-guest-15-30.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "B-guest-17-40",
+      "tower": "B",
+      "roomId": "guest",
+      "timePreset": "17-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\B-guest-17-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "B-guest-19-45",
+      "tower": "B",
+      "roomId": "guest",
+      "timePreset": "19-45",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\B-guest-19-45.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "B-guest-21-40",
+      "tower": "B",
+      "roomId": "guest",
+      "timePreset": "21-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\B-guest-21-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "B-bath-15-30",
+      "tower": "B",
+      "roomId": "bath",
+      "timePreset": "15-30",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\B-bath-15-30.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "B-bath-17-40",
+      "tower": "B",
+      "roomId": "bath",
+      "timePreset": "17-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\B-bath-17-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "B-bath-19-45",
+      "tower": "B",
+      "roomId": "bath",
+      "timePreset": "19-45",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\B-bath-19-45.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "B-bath-21-40",
+      "tower": "B",
+      "roomId": "bath",
+      "timePreset": "21-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\B-bath-21-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "A-living-15-30",
+      "tower": "A",
+      "roomId": "living",
+      "timePreset": "15-30",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\A-living-15-30.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "A-living-17-40",
+      "tower": "A",
+      "roomId": "living",
+      "timePreset": "17-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\A-living-17-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "A-living-19-45",
+      "tower": "A",
+      "roomId": "living",
+      "timePreset": "19-45",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\A-living-19-45.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "A-living-21-40",
+      "tower": "A",
+      "roomId": "living",
+      "timePreset": "21-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\A-living-21-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "A-master-15-30",
+      "tower": "A",
+      "roomId": "master",
+      "timePreset": "15-30",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\A-master-15-30.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "A-master-17-40",
+      "tower": "A",
+      "roomId": "master",
+      "timePreset": "17-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\A-master-17-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "A-master-19-45",
+      "tower": "A",
+      "roomId": "master",
+      "timePreset": "19-45",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\A-master-19-45.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "A-master-21-40",
+      "tower": "A",
+      "roomId": "master",
+      "timePreset": "21-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\A-master-21-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "A-kitchen-15-30",
+      "tower": "A",
+      "roomId": "kitchen",
+      "timePreset": "15-30",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\A-kitchen-15-30.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "A-kitchen-17-40",
+      "tower": "A",
+      "roomId": "kitchen",
+      "timePreset": "17-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\A-kitchen-17-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "A-kitchen-19-45",
+      "tower": "A",
+      "roomId": "kitchen",
+      "timePreset": "19-45",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\A-kitchen-19-45.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "A-kitchen-21-40",
+      "tower": "A",
+      "roomId": "kitchen",
+      "timePreset": "21-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\A-kitchen-21-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "A-guest-15-30",
+      "tower": "A",
+      "roomId": "guest",
+      "timePreset": "15-30",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\A-guest-15-30.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "A-guest-17-40",
+      "tower": "A",
+      "roomId": "guest",
+      "timePreset": "17-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\A-guest-17-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "A-guest-19-45",
+      "tower": "A",
+      "roomId": "guest",
+      "timePreset": "19-45",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\A-guest-19-45.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "A-guest-21-40",
+      "tower": "A",
+      "roomId": "guest",
+      "timePreset": "21-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\A-guest-21-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "A-bath-15-30",
+      "tower": "A",
+      "roomId": "bath",
+      "timePreset": "15-30",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\A-bath-15-30.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "A-bath-17-40",
+      "tower": "A",
+      "roomId": "bath",
+      "timePreset": "17-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\A-bath-17-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "A-bath-19-45",
+      "tower": "A",
+      "roomId": "bath",
+      "timePreset": "19-45",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\A-bath-19-45.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "A-bath-21-40",
+      "tower": "A",
+      "roomId": "bath",
+      "timePreset": "21-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\A-bath-21-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "PH20-grand-salon-15-30",
+      "tower": "PH20",
+      "roomId": "grand-salon",
+      "timePreset": "15-30",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\PH20-grand-salon-15-30.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "PH20-grand-salon-17-40",
+      "tower": "PH20",
+      "roomId": "grand-salon",
+      "timePreset": "17-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\PH20-grand-salon-17-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "PH20-grand-salon-19-45",
+      "tower": "PH20",
+      "roomId": "grand-salon",
+      "timePreset": "19-45",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\PH20-grand-salon-19-45.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "PH20-grand-salon-21-40",
+      "tower": "PH20",
+      "roomId": "grand-salon",
+      "timePreset": "21-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\PH20-grand-salon-21-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "PH20-sky-spa-15-30",
+      "tower": "PH20",
+      "roomId": "sky-spa",
+      "timePreset": "15-30",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\PH20-sky-spa-15-30.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "PH20-sky-spa-17-40",
+      "tower": "PH20",
+      "roomId": "sky-spa",
+      "timePreset": "17-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\PH20-sky-spa-17-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "PH20-sky-spa-19-45",
+      "tower": "PH20",
+      "roomId": "sky-spa",
+      "timePreset": "19-45",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\PH20-sky-spa-19-45.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "PH20-sky-spa-21-40",
+      "tower": "PH20",
+      "roomId": "sky-spa",
+      "timePreset": "21-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\PH20-sky-spa-21-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "PH20-dining-gallery-15-30",
+      "tower": "PH20",
+      "roomId": "dining-gallery",
+      "timePreset": "15-30",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\PH20-dining-gallery-15-30.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "PH20-dining-gallery-17-40",
+      "tower": "PH20",
+      "roomId": "dining-gallery",
+      "timePreset": "17-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\PH20-dining-gallery-17-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "PH20-dining-gallery-19-45",
+      "tower": "PH20",
+      "roomId": "dining-gallery",
+      "timePreset": "19-45",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\PH20-dining-gallery-19-45.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "PH20-dining-gallery-21-40",
+      "tower": "PH20",
+      "roomId": "dining-gallery",
+      "timePreset": "21-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\PH20-dining-gallery-21-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "PH20-master-suite-15-30",
+      "tower": "PH20",
+      "roomId": "master-suite",
+      "timePreset": "15-30",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\PH20-master-suite-15-30.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "PH20-master-suite-17-40",
+      "tower": "PH20",
+      "roomId": "master-suite",
+      "timePreset": "17-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\PH20-master-suite-17-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "PH20-master-suite-19-45",
+      "tower": "PH20",
+      "roomId": "master-suite",
+      "timePreset": "19-45",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\PH20-master-suite-19-45.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    },
+    {
+      "id": "PH20-master-suite-21-40",
+      "tower": "PH20",
+      "roomId": "master-suite",
+      "timePreset": "21-40",
+      "targetResolution": "4096x2048",
+      "outputPath": "public\\assets\\panoramas\\PH20-master-suite-21-40.avif",
+      "fileSizeBytes": 0,
+      "status": "pending"
+    }
+  ]
+}

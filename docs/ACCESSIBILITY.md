@@ -1,0 +1,7 @@
+# Accessibility Engineering — Premier Real Estate
+
+- **Keyboard Navigation**: Full tab order across navbar, floor chooser pill, grouped floor directory, room tabs, previous/next buttons, arrival cards, and booking form. `ArrowLeft`/`ArrowRight`/`ArrowUp`/`ArrowDown` rotate towers or look around rooms; `1`–`5` jump to rooms; `Escape` unwinds overlays and views cleanly (`BookingDialog -> FloorList -> Room -> Floor -> Tower`).
+- **Focus Management & ARIA**: Visible `2 px` gold `:focus-visible` outlines, semantic landmarks (`header`, `nav`, `aside`, `dialog`, `listbox`, `option`), `aria-live="polite"` status announcements in [`App.tsx`](../src/app/App.tsx), accessible range slider labels (`aria-valuetext`), and focus trapping + prior-focus restoration inside [`BookingDialog.tsx`](../src/ui/BookingDialog.tsx).
+- **Reduced Motion**: Respects `prefers-reduced-motion: reduce` by skipping preloader animations, finishing camera/floor transitions immediately, disabling idle room drift, and suspending decorative CSS pulses.
+- **Touch Targets & Safe Areas**: Mobile controls preserve `>= 44 px` hit areas and CSS `env(safe-area-inset-*)` spacing across `100dvh`.
+- **Non-WebGL Accessible Mode**: [`LightTourFallback.tsx`](../src/ui/LightTourFallback.tsx) automatically engages when WebGL fails or context is lost, exposing all 33 concept residences, room descriptions, arrival highlights, and the booking preview form.
