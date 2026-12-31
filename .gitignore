@@ -3,6 +3,8 @@ dist/
 coverage/
 e2e/captures/
 pipeline/out/
+__pycache__/
+*.pyc
 .env
 .env.local
 *.log
